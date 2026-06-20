@@ -1,0 +1,145 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>AI/ML Engineer Portfolio</title>
+    <meta name="description" content="AI/ML engineer portfolio generated from resume data.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+    <link rel="icon" href="./static/profile-mark.png">
+    <link rel="stylesheet" href="./static/style.css">
+  </head>
+  <body>
+    <header class="site-header">
+      <nav class="nav shell" aria-label="Primary navigation">
+        <div class="nav-links" data-nav-links>
+          <a href="#profile" data-nav-link data-view-target="profile">Profile</a>
+          <a href="#experience" data-nav-link data-view-target="experience">Experience</a>
+          <a href="#education" data-nav-link data-view-target="education">Education</a>
+          <a href="#skills" data-nav-link data-view-target="skills">Skills</a>
+          <a href="#projects" data-nav-link data-view-target="projects">Projects</a>
+          <a href="#hackathon" data-nav-link data-view-target="hackathon">Hackathon</a>
+          <a href="#certification" data-nav-link data-view-target="certification">Certification</a>
+          <a href="#contact" data-nav-link data-view-target="contact">Contact</a>
+        </div>
+        <button class="theme-toggle" type="button" aria-label="Switch to dark theme">
+          <span class="theme-icon" aria-hidden="true"></span>
+        </button>
+      </nav>
+    </header>
+
+    <main id="top" class="shell">
+      <section id="profile" class="hero reveal view-section is-active-view" aria-labelledby="hero-title" data-view="profile">
+        <div class="hero-grid">
+          <div class="hero-main">
+            <h1 id="hero-title" data-field="name">Loading profile</h1>
+            <p class="role" data-field="title"></p>
+            <p class="hero-copy" data-field="summary"></p>
+            <div class="capability-row" data-list="capabilities"></div>
+            <div class="hero-actions">
+              <a class="button button-primary" href="#projects" data-view-target="projects">View projects</a>
+              <a class="button button-ghost" data-field="resume_path" href="./resume.pdf">Download resume</a>
+            </div>
+            <div class="contact-strip" aria-label="Profile links" data-list="hero_links"></div>
+          </div>
+          <aside class="signal-board" aria-label="Profile snapshot">
+            <div class="signal-header">
+              <span>Profile signal</span>
+              <span data-field="signal_status">Ready</span>
+            </div>
+            <div class="signal-focus">
+              <span>Current focus</span>
+              <strong data-field="focus_label">Applied AI</strong>
+            </div>
+            <div class="featured-project" data-list="featured_project"></div>
+            <div class="signal-metrics" data-list="hero_metrics"></div>
+            <div class="signal-stack" data-list="hero_stack"></div>
+          </aside>
+        </div>
+      </section>
+
+      <section id="projects" class="section reveal view-section" aria-labelledby="projects-title" data-view="projects" hidden>
+        <div class="section-heading">
+          <h2 id="projects-title">Projects</h2>
+          <div class="section-actions">
+            <p data-field="project_count"></p>
+            <button class="section-control" type="button" data-action="toggle-projects">Expand all</button>
+          </div>
+        </div>
+        <div class="project-list" data-list="projects"></div>
+      </section>
+
+      <section id="skills" class="section reveal view-section" aria-labelledby="skills-title" data-view="skills" hidden>
+        <div class="section-heading">
+          <h2 id="skills-title">Skills</h2>
+          <div class="skill-filters" data-list="skill_filters" aria-label="Skill filters"></div>
+        </div>
+        <div class="skills-grid" data-list="skills"></div>
+      </section>
+
+      <section id="experience" class="section reveal view-section" aria-labelledby="experience-title" data-view="experience" hidden>
+        <div class="section-heading">
+          <h2 id="experience-title">Experience</h2>
+          <div class="section-filter" data-list="experience_filter" aria-label="Experience filter"></div>
+        </div>
+        <div class="timeline-list" data-list="experience"></div>
+      </section>
+
+      <section id="education" class="section reveal view-section" aria-labelledby="education-title" data-view="education" hidden>
+        <div class="section-heading">
+          <h2 id="education-title">Education</h2>
+        </div>
+        <div class="timeline-list" data-list="education"></div>
+      </section>
+
+      <section id="hackathon" class="section reveal view-section" aria-labelledby="hackathon-title" data-view="hackathon" hidden>
+        <div class="section-heading">
+          <h2 id="hackathon-title">Hackathon</h2>
+        </div>
+        <div class="hackathon-grid" data-list="hackathons"></div>
+      </section>
+
+      <section id="certification" class="section reveal view-section" aria-labelledby="certification-title" data-view="certification" hidden>
+        <div class="section-heading">
+          <h2 id="certification-title">Certification</h2>
+        </div>
+        <div class="simple-list" data-list="certifications">
+          <article class="simple-card">
+            <h3>Certifications</h3>
+            <p>[Add certification name, issuer, date, and credential link here]</p>
+          </article>
+        </div>
+      </section>
+
+      <section id="contact" class="section contact-section reveal view-section" aria-labelledby="contact-title" data-view="contact" hidden>
+        <div class="section-heading contact-section-heading">
+          <h2 id="contact-title">Contact</h2>
+        </div>
+        <div class="contact-panel">
+          <div class="contact-header">
+            <div class="contact-copy">
+              <p>Open to AI/ML Engineer, Applied LLM, and Data Science roles.</p>
+            </div>
+            <div class="contact-status">
+              <span>Status</span>
+              <strong>Open to opportunities</strong>
+            </div>
+          </div>
+          <div class="contact-actions" data-list="contact_actions"></div>
+          <div class="contact-fit">
+            <span>Best fit</span>
+            <p>AI Engineer · ML Engineer · Applied Scientist · Data Scientist</p>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <p data-field="footer">Portfolio generated from resume data.</p>
+    </footer>
+
+    <script src="./static/script.js" defer></script>
+  </body>
+</html>

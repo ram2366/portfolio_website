@@ -1,0 +1,300 @@
+{
+  "name": "Ram Kandalkar",
+  "title": "ML Engineer | LLMs | Agentic AI | Computer Vision | NLP | IIT Bombay",
+  "market_badge": "AI / ML Engineer - Open to roles in Europe and India",
+  "summary": "ML Engineer with an Integrated Dual Degree from IIT Bombay and a minor in Data Science and Artificial Intelligence. Experienced in building machine learning and AI applications including RAG-based systems, deep learning models, and data-driven analytics solutions. Seeking role in the domain of Data, ML and AI.",
+  "contact": {
+    "email": "kandalkarram@gmail.com",
+    "phone": "+91 9970078816",
+    "linkedin": "https://www.linkedin.com/in/ram-kandalkar-86621b201",
+    "github": "https://github.com/ram2366",
+    "location": ""
+  },
+  "skills": [
+    {
+      "category": "Languages",
+      "items": [
+        "Python",
+        "SQL",
+        "R",
+        "C++",
+        "MATLAB"
+      ]
+    },
+    {
+      "category": "AI & LLMs",
+      "items": [
+        "LangChain",
+        "LangGraph",
+        "MCP",
+        "RAG",
+        "ChromaDB",
+        "FAISS",
+        "ReAct Prompting",
+        "Fine-tuning",
+        "Prompt Engineering"
+      ]
+    },
+    {
+      "category": "ML & Deep Learning",
+      "items": [
+        "PyTorch",
+        "TensorFlow",
+        "Scikit-learn",
+        "OpenCV",
+        "YOLO",
+        "spaCy",
+        "NLTK",
+        "Transformers",
+        "LSTM"
+      ]
+    },
+    {
+      "category": "Cloud & MLOps",
+      "items": [
+        "AWS",
+        "FastAPI",
+        "PySpark",
+        "Git",
+        "Docker",
+        "AirFlow",
+        "MLflow",
+        "Weights & Biases"
+      ]
+    },
+    {
+      "category": "Data & Analytics",
+      "items": [
+        "NumPy",
+        "Pandas",
+        "Matplotlib",
+        "Tableau",
+        "Power BI"
+      ]
+    }
+  ],
+  "experience": [
+    {
+      "role": "ML Engineer",
+      "company": "Publicis Sapient Bangalore, India",
+      "dates": "Aug 2025 - Present",
+      "location": "",
+      "logo": "./static/logo/experience/publicis_sapient.png",
+      "description": [
+        "Completed an intensive 2-month AI training program with 3 projects; received Embracing the Future award.",
+        "Built a Python SDK and FastAPI API layer for automated social media publishing across 3 platforms.",
+        "Developed a bulk email campaigning service with dynamic personalization, adopted by internal teams."
+      ]
+    },
+    {
+      "role": "Data Scientist Intern",
+      "company": "SaralX Mumbai, India",
+      "dates": "Jun 2023 - Jul 2023",
+      "location": "",
+      "logo": "./static/logo/experience/saralx.png",
+      "description": [
+        "Applied Detectron2 R-CNN trained on MFD dataset for mathematical equation detection, achieving 79.6 mAP.",
+        "Compared pre-trained models like Multi-Type-TD-TSR, and Table Transformers to achieve accuracy up to 80%.",
+        "Increased accuracy to 85% by fine-tuning Table Transformer on curated dataset of tables in different language"
+      ]
+    },
+    {
+      "role": "Data Analyst Intern",
+      "company": "Beardo Remote",
+      "dates": "Dec 2022 - Jan 2023",
+      "location": "",
+      "logo": "./static/logo/experience/beardo.png",
+      "description": [
+        "Employed Beautiful Soup for data scraping; Clustered and Mapped product reviews of all e-commerce platforms.",
+        "Trained sentiment analysis model on reviews with 95.34 % accuracy to analyze reviews qualitatively at scale.",
+        "Developed Tableau dashboards with multiple filters for product analysis, reducing 10+ man hours weekly."
+      ]
+    },
+    {
+      "role": "MITACS Globalink Research Internship",
+      "company": "University of Alberta",
+      "dates": "May 2024 - Jul 2024",
+      "location": "",
+      "logo": "./static/logo/experience/university_of_alberta.png",
+      "description": [
+        "Methane Emissions Modelling Edmonton, Canada",
+        "Implemented Inverse Distance Weighted interpolation with limit and direction constraints for spatial accuracy.",
+        "Trained neural network to predict Kriging parameters; Applied cluster and emission factors analysis using SHAP."
+      ]
+    },
+    {
+      "role": "Summer Internship",
+      "company": "University of North Carolina at Greensboro",
+      "dates": "May 2022 - Jul 2022",
+      "location": "",
+      "logo": "./static/logo/experience/uncg.png",
+      "description": [
+        "Internship experience listed on LinkedIn.",
+        "[Add project scope and outcomes here]"
+      ]
+    },
+    {
+      "role": "Research Project Assistant",
+      "company": "IIT Bombay - Shailesh J. Mehta School of Management",
+      "dates": "Feb 2022 - Jul 2022",
+      "location": "",
+      "logo": "./static/logo/experience/sjmsom.png",
+      "description": [
+        "Internship experience listed on LinkedIn.",
+        "[Add research scope and outcomes here]"
+      ]
+    },
+    {
+      "role": "Operational Coordinator",
+      "company": "E-Cell, IIT Bombay",
+      "dates": "May 2021 - Feb 2022",
+      "location": "Mumbai, Maharashtra, India",
+      "logo": "./static/logo/experience/ecell.png",
+      "description": [
+        "Part-time operational coordination role listed on LinkedIn.",
+        "[Add responsibilities and outcomes here]"
+      ]
+    },
+    {
+      "role": "Volunteer",
+      "company": "NSS IIT Bombay",
+      "dates": "Nov 2020 - Jul 2021",
+      "location": "Mumbai, Maharashtra, India",
+      "logo": "./static/logo/experience/nss.png",
+      "description": [
+        "Part-time volunteer role listed on LinkedIn.",
+        "[Add initiatives and outcomes here]"
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "title": "Finsight: Agentic Market Researcher",
+      "date": "Sept 2025",
+      "metric": "14+ tools",
+      "description": "Complete stock research agent Developed a researcher system providing technical, fundamental data, latest news, and sentiment notifications. Built agentic research system with ReAct prompting and 14+ tools, including RAG-based personal finance agent.",
+      "tech_stack": [
+        "LangChain",
+        "RAG",
+        "FastAPI"
+      ],
+      "links": []
+    },
+    {
+      "title": "Image Captioning System",
+      "date": "Jun 2024",
+      "metric": "BLEU-1 score to 0.63",
+      "description": "Deep Learning Project Implemented CNN encoder with LSTM decoder to extract text prompts from images using the Flickr8k dataset. Improved BLEU-1 score to 0.63 by using CNN for feature generation and Transformer based encoder-decoder.",
+      "tech_stack": [
+        "TensorFlow",
+        "Transformer"
+      ],
+      "links": []
+    },
+    {
+      "title": "Stock Market Analysis Using Machine Learning",
+      "date": "Jan 2024",
+      "metric": "R2 scores of 0.95",
+      "description": "Time Series analysis of stock market Performed Stock Sentiment Analysis on Stock Market News Headlines using NLTK and RandomForestClassifier. Achieved R2 scores of 0.95 with ARIMA model and 0.86 with LSTM in predicting following 30-day closing prices.",
+      "tech_stack": [
+        "Python",
+        "NLP",
+        "ARIMA",
+        "LSTM"
+      ],
+      "links": []
+    }
+  ],
+  "education": [
+    {
+      "institution": "Indian Institute of Technology, Bombay, Mumbai, India",
+      "degree": "Dual Degree in Metallurgy Engineering and Materials Science",
+      "dates": "Nov 2020 - May 2025",
+      "location": "Mumbai, India",
+      "logo": "./static/logo/education/iitb.png"
+    },
+    {
+      "institution": "Indian Institute of Technology, Bombay, Mumbai, India",
+      "degree": "Minor Degree in Data Science and Artificial Intelligence",
+      "dates": "Jul 2023 - May 2025",
+      "location": "Mumbai, India",
+      "logo": "./static/logo/education/iitb.png"
+    }
+  ],
+  "hackathons": [
+    {
+      "title": "JanArogya AI",
+      "event": "AI for Bharat Hackathon 2026",
+      "theme": "Healthcare AI",
+      "metric": "Built in 48 hours",
+      "description": "AI-powered multi-role healthcare platform for rural India, connecting ASHA workers, doctors, and health officers across onboarding, AI triage, telemedicine, SOAP-note generation, and disease surveillance.",
+      "tech_stack": [
+        "Amazon Bedrock",
+        "Amazon Transcribe",
+        "FastAPI",
+        "React",
+        "AWS Lambda",
+        "PostgreSQL"
+      ],
+      "links": [
+        {
+          "label": "Open case study",
+          "url": "./static/case-studies/janarogya-casestudy.html"
+        }
+      ]
+    },
+    {
+      "title": "Voyage AI",
+      "event": "Google GenAI Hackathon 2025",
+      "theme": "Generative Travel Planning",
+      "metric": "30 tabs to one journey",
+      "description": "AI travel planning product that converts scattered discovery, preferences, maps, and itinerary decisions into a single guided flow with mapped day-by-day travel plans.",
+      "tech_stack": [
+        "React",
+        "Vite",
+        "Gemini 1.5 Flash",
+        "FastAPI",
+        "Google Maps"
+      ],
+      "links": [
+        {
+          "label": "Open case study",
+          "url": "./static/case-studies/voyage-ai-casestudy.html"
+        }
+      ]
+    }
+  ],
+  "certifications": [
+    {
+      "name": "Amazon Web Services Cloud Practitioner",
+      "issuer": "Amazon Web Services (AWS)",
+      "dates": "Issued Nov 2025 - Expires Nov 2028",
+      "logo": "./static/logo/certificate/aws.png"
+    },
+    {
+      "name": "Machine Learning",
+      "issuer": "Coursera",
+      "dates": "Issued Feb 2022",
+      "logo": "./static/logo/certificate/coursera.png"
+    },
+    {
+      "name": "Data Science and Machine Learning Bootcamp",
+      "issuer": "udemy online courses",
+      "dates": "Issued Dec 2021",
+      "logo": "./static/logo/certificate/udemy.png"
+    },
+    {
+      "name": "Machine Learning and Deep Learning Bootcamp",
+      "issuer": "Analytics Club, IIT Bombay",
+      "dates": "Issued Dec 2021",
+      "logo": "./static/logo/certificate/analytics_club.png"
+    },
+    {
+      "name": "Analytics 101",
+      "issuer": "Analytics Club, IIT Bombay",
+      "dates": "Issued Jul 2021",
+      "logo": "./static/logo/certificate/analytics_club.png"
+    }
+  ],
+  "resume_path": "./resume.pdf"
+}
